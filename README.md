@@ -1,9 +1,9 @@
 ## [声轨 · Soundtrack](https://github.com/liang666-g/Soundtrack)
 
-Windows 桌面音乐播放器和 Edge 音轨提取扩展。支持本地播放、同步歌词和播放列表，也能将获授权的 B 站视频音轨保存到本地。默认保留原音质，导出后自动校验。
+Windows 桌面音乐播放器。把本地音乐和在线歌曲放进同一张歌单，用黑胶唱片、方形封面或纯净歌词模式听歌。支持听歌识曲，也可通过 Edge 或 Chrome 扩展保存已获授权的网页音轨。
 
-**[下载 Windows x64 安装包](https://github.com/liang666-g/Soundtrack/releases/latest/download/Soundtrack-Windows-x64.zip)**　·　[安装说明](https://github.com/liang666-g/Soundtrack#首次安装)　·　[查看源码](https://github.com/liang666-g/Soundtrack)
+**[下载最新版 · Windows x64 EXE](https://github.com/liang666-g/Soundtrack/releases/latest/download/Soundtrack-Setup-x64.exe)**　·　[安装与扩展配置](https://github.com/liang666-g/Soundtrack#首次安装)　·　[更新与卸载](https://github.com/liang666-g/Soundtrack#更新与卸载)　·　[版本说明](https://github.com/liang666-g/Soundtrack/releases/latest)
 
-首次安装需要 Python 3.12（64 位）和网络连接。完整解压后双击 `1-安装.cmd`，可选择单独安装播放器或同时安装扩展连接组件。
+适用于 Windows 10 / 11 64 位。首次安装请联网运行 `Soundtrack-Setup-x64.exe`，按向导选择目录、快捷方式和可选组件。已有 EXE 安装版可在「设置 → 检查更新」中升级，或退出声轨后用新版 EXE 在原目录重新安装。
 
 [![声轨桌面播放器界面](https://raw.githubusercontent.com/liang666-g/Soundtrack/main/docs/player.png)](https://github.com/liang666-g/Soundtrack)
